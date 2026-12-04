@@ -23,12 +23,12 @@ DATABASE_URL="mysql://root:@localhost:3306/smartstage"
 Installez les dépendances de l’API et du frontend :
 
 ```dans un terminal:
-  npm install --global pnpm
+    npm install -g pnpm@10
 ```
 ```terminal depuis la racine de projet:
 cd smartstage-api
 Copy-Item .env.example .env
-pnpm install
+pnpm install --frozen-lockfile
 pnpm exec prisma generate
 ```
 
