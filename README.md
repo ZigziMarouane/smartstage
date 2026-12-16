@@ -68,4 +68,15 @@ flowchart LR
     DB --> T[Table stages]
 ```
 ### rendu lors du premier lancement
+<img src="affichage initial.png">
+
+### formulaire d’ajout
+<img src="form d'ajout.png">
+
+### formulaire de modification
+<img src="form modification.png">
+
+### Recherche 
+
+<img src="recherche.png">
 
