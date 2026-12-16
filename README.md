@@ -53,13 +53,9 @@ npm run dev
 ```
 
 Ouvrez l’adresse indiquée par Vite, généralement `http://localhost:5173`.
-
-### rendu lors du premier lancement
-
-
+```mermaid
 flowchart LR
     U[Utilisateur] --> F[Frontend React 19 + Vite + Tailwind CSS]
-
     F -->|HTTP / JSON| API[NestJS API REST<br/>localhost:3000]
 
     subgraph Backend
@@ -70,3 +66,6 @@ flowchart LR
 
     P -->|Prisma ORM| DB[(MySQL<br/>XAMPP :3306)]
     DB --> T[Table stages]
+```
+### rendu lors du premier lancement
+
